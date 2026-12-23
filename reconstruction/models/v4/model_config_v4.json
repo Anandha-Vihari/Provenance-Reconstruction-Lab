@@ -1,0 +1,11 @@
+{
+  "vocab_sizes": {
+    "event": 21,
+    "source": 5,
+    "destination": 5
+  },
+  "embedding_dim": 32,
+  "graph_hidden_dim": 64,
+  "gru_hidden_dim": 64,
+  "max_missing": 5
+}

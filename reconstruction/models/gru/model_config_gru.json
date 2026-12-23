@@ -1,0 +1,9 @@
+{
+  "version": "GRU-CADETS-V2",
+  "architecture": "GRUEventTypeModel",
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "seq_len": 6,
+  "num_layers": 2,
+  "checkpoint": "best_gru_model.pth"
+}

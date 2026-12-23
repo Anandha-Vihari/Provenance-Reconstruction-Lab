@@ -1,0 +1,16 @@
+{
+  "source": {
+    "PAD": 0,
+    "UNKNOWN": 1,
+    "file": 2,
+    "process": 3,
+    "socket": 4
+  },
+  "destination": {
+    "PAD": 0,
+    "UNKNOWN": 1,
+    "file": 2,
+    "process": 3,
+    "socket": 4
+  }
+}
